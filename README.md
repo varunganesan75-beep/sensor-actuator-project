@@ -35,7 +35,7 @@ The Arduino reads the sensor value every 500 milliseconds.
 The project was tested using the Wokwi Arduino Simulator.
 
 ## Wiring Diagram
-See wiring.png in this repository.
+See Wiring.png in this repository.
 
 ## Source Code
 See sketch.ino in this repository.
